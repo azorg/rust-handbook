@@ -1,0 +1,11 @@
+# Локальная копия оригинальной книги (site/book/) — не для публикации.
+# Всегда можно скачать заново:
+#   https://doc.rust-lang.ru/book/print.html
+#   или: git clone https://github.com/rust-lang-ru/rust_book_2ed
+site/
+
+# Служебные файлы
+*.swp
+*~
+tools/reference.odt
+tools/rust-ref.odt
